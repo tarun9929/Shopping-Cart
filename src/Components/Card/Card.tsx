@@ -1,5 +1,6 @@
 import React from "react";
 import type { Product } from "@/Interface/Product";
+import { FaCartPlus } from "react-icons/fa";
 
 function Card(props: { product: Product }) {
   return (
@@ -18,16 +19,15 @@ function Card(props: { product: Product }) {
             exercitationem praesentium nihil.
           </p>
         </div>
-        <div className="px-6 pt-4 pb-2">
-          <span className="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
-            #photography
-          </span>
-          <span className="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
-            #travel
-          </span>
-          <span className="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
-            #winter
-          </span>
+        <div className="px-6 pt-4 pb-2 flex gap-3 flex-col">
+          <button className="bg-blue-500 w-full text-white py-2 flex flex-row-reverse gap-3 justify-center items-center">
+            <span>Add To Cart</span>
+            <FaCartPlus />
+          </button>
+          <button className="bg-blue-500 w-full text-white py-2 flex flex-row-reverse gap-3 justify-center items-center">
+            <span>Buy Now</span>
+            <FaCartPlus />
+          </button>
         </div>
       </div>
     </>
