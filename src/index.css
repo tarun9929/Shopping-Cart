@@ -2,4 +2,7 @@
 
 @theme {
   --font-display: "Momo Signature", cursive;
+  
+  /* breakpoints */
+  --breakpoint-xs: 350px
 }
