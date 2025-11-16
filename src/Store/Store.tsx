@@ -1,9 +1,12 @@
 import { configureStore } from "@reduxjs/toolkit";
 import type { ReactNode } from "react";
 import { Provider } from "react-redux";
+import CartSliceReducer from "@/Slices/CartSlice";
 
 const store = configureStore({
-  reducer: {},
+  reducer: {
+    CartSliceReducer,
+  },
 });
 
 export default function StoreProvider({

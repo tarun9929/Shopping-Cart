@@ -3,12 +3,19 @@ import type { Product } from "@/Interface/Product";
 
 interface p {
     discountedTotal: number,
-    id: number,
+    id: string,
     products: Product[],
     total: number,
     totalProducts: number,
     totalQuantity: number,
     userId: number,
+}
+
+interface ApiResponse {
+    carts: p[],
+    limit: number,
+    skip: number,
+    totel: number
 }
 
 export default function useDummyApiData() {
@@ -22,15 +29,9 @@ export default function useDummyApiData() {
                 throw Error("Can not get the data from api");
             }
 
-            const jsonData = await result.json();
+            const jsonData = await result.json() as ApiResponse;
 
-            // jsonData.carts.forEact((elm:p) => {
-            //     setData((prev) => {
-            //         return [...prev , ...elm.products]
-            //     })
-            // })
-
-            jsonData.carts.forEach((element:p) => {
+            jsonData.carts.forEach((element) => {
                 setData((prev) => {
                     return [...prev , ...element.products]
                 })

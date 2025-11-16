@@ -1,7 +1,7 @@
 export interface Product {
     discountPercentage: number,
     discountedTotal: number,
-    id: number,
+    id: string,
     price: number,
     quantity: number,
     thumbnail: string,
